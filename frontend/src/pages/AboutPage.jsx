@@ -5,12 +5,14 @@ import {
     SparklesIcon,
   } from "lucide-react";
   
+import BorderAnimatedContainer from "../components/BorderAnimatedContainer";
+  
   function AboutPage() {
     return (
       <div className="relative z-10 max-w-6xl mx-auto px-6 py-20">
   
         {/* HERO */}
-        <div className="text-center">
+        <div className="text-center mb-20">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-cyan-500/20 bg-cyan-500/10 text-cyan-400">
             <SparklesIcon size={18} />
             About FreeLife
@@ -30,23 +32,26 @@ import {
         </div>
   
         {/* STORY */}
-        <div className="mt-20 p-8 rounded-3xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
-          <h2 className="text-3xl font-bold text-slate-100 mb-4">
-            Our Mission
-          </h2>
-  
-          <p className="text-slate-400 leading-relaxed">
-            We believe communication should be simple, fast, and accessible to
-            everyone. FreeLife was created to provide a seamless messaging
-            experience that keeps friends, families, and communities connected
-            anytime and anywhere.
-          </p>
-        </div>
+        <BorderAnimatedContainer>
+            <div className="mt-0 p-8 rounded-2xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
+            <h2 className="text-3xl font-bold text-slate-100 mb-4">
+                Our Mission
+            </h2>
+    
+            <p className="text-slate-400 leading-relaxed">
+                We believe communication should be simple, fast, and accessible to
+                everyone. FreeLife was created to provide a seamless messaging
+                experience that keeps friends, families, and communities connected
+                anytime and anywhere.
+            </p>
+            </div>
+        </BorderAnimatedContainer>
   
         {/* FEATURES */}
+        
         <div className="grid md:grid-cols-3 gap-6 mt-12">
-  
-          <div className="p-6 rounded-3xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
+        <BorderAnimatedContainer>
+          <div className="p-6 rounded-2xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
             <MessageCircleIcon
               className="text-cyan-400 mb-4"
               size={34}
@@ -60,8 +65,9 @@ import {
               Send messages instantly with a smooth and responsive experience.
             </p>
           </div>
-  
-          <div className="p-6 rounded-3xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
+          </BorderAnimatedContainer>
+          <BorderAnimatedContainer>
+          <div className="p-6 rounded-2xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
             <UsersIcon
               className="text-pink-400 mb-4"
               size={34}
@@ -75,8 +81,9 @@ import {
               Build relationships and engage with people who share your interests.
             </p>
           </div>
-  
-          <div className="p-6 rounded-3xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
+          </BorderAnimatedContainer>
+          <BorderAnimatedContainer>
+          <div className="p-6 rounded-2xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
             <ShieldCheckIcon
               className="text-green-400 mb-4"
               size={34}
@@ -90,6 +97,7 @@ import {
               We prioritize security and privacy to keep your conversations safe.
             </p>
           </div>
+          </BorderAnimatedContainer>
   
         </div>
   

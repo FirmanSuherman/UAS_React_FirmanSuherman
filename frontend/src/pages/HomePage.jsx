@@ -1,5 +1,6 @@
 import { MessageCircleIcon, UsersIcon, ShieldCheckIcon } from "lucide-react";
 import { Link } from "react-router-dom";
+import BorderAnimatedContainer from "../components/BorderAnimatedContainer";
 
 function HomePage() {
   return (
@@ -48,36 +49,41 @@ function HomePage() {
 
       {/* FEATURES */}
       <div className="grid md:grid-cols-3 gap-6 mt-24">
+        <BorderAnimatedContainer>
+            <div className="p-6 rounded-4xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
+                <MessageCircleIcon className="text-cyan-400 mb-4" size={32} />
+                <h3 className="text-xl font-semibold text-slate-100">
+                Instant Messaging
+                </h3>
+                <p className="mt-2 text-slate-400">
+                Send and receive messages in real time with lightning-fast delivery.
+                </p>
+            </div>
+        </BorderAnimatedContainer>
+        
+        <BorderAnimatedContainer>
+            <div className="p-6 rounded-4xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
+            <UsersIcon className="text-pink-400 mb-4" size={32} />
+            <h3 className="text-xl font-semibold text-slate-100">
+                Community Rooms
+            </h3>
+            <p className="mt-2 text-slate-400">
+                Join public groups and connect with people sharing your interests.
+            </p>
+            </div>
+        </BorderAnimatedContainer>
 
-        <div className="p-6 rounded-3xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
-          <MessageCircleIcon className="text-cyan-400 mb-4" size={32} />
-          <h3 className="text-xl font-semibold text-slate-100">
-            Instant Messaging
-          </h3>
-          <p className="mt-2 text-slate-400">
-            Send and receive messages in real time with lightning-fast delivery.
-          </p>
-        </div>
-
-        <div className="p-6 rounded-3xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
-          <UsersIcon className="text-pink-400 mb-4" size={32} />
-          <h3 className="text-xl font-semibold text-slate-100">
-            Community Rooms
-          </h3>
-          <p className="mt-2 text-slate-400">
-            Join public groups and connect with people sharing your interests.
-          </p>
-        </div>
-
-        <div className="p-6 rounded-3xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
-          <ShieldCheckIcon className="text-green-400 mb-4" size={32} />
-          <h3 className="text-xl font-semibold text-slate-100">
-            Secure & Private
-          </h3>
-          <p className="mt-2 text-slate-400">
-            Your conversations stay protected with secure authentication.
-          </p>
-        </div>
+        <BorderAnimatedContainer>
+            <div className="p-6 rounded-4xl border border-slate-700 bg-slate-800/40 backdrop-blur-md">
+            <ShieldCheckIcon className="text-green-400 mb-4" size={32} />
+            <h3 className="text-xl font-semibold text-slate-100">
+                Secure & Private
+            </h3>
+            <p className="mt-2 text-slate-400">
+                Your conversations stay protected with secure authentication.
+            </p>
+            </div>
+        </BorderAnimatedContainer>
 
       </div>
     </div>

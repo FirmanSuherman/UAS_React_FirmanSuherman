@@ -1,3 +1,5 @@
+
+import BorderAnimatedContainer from "../components/BorderAnimatedContainer";
 const guides = [
     {
       image: "/gambar1.png",
@@ -81,10 +83,11 @@ const guides = [
         {/* STEPS */}
         <div className="space-y-12">
           {guides.map((item, index) => (
+            <BorderAnimatedContainer>
             <div
               key={index}
               className="
-                rounded-3xl
+                rounded-2xl
                 border border-slate-700
                 bg-slate-800/40
                 backdrop-blur-md
@@ -119,6 +122,7 @@ const guides = [
   
               </div>
             </div>
+            </BorderAnimatedContainer>
           ))}
         </div>
   
