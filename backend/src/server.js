@@ -33,3 +33,7 @@ server.listen(PORT, () => {
   console.log("Server running on port: " + PORT);
   connectDB();
 });
+
+//pw=pKDWlVHFxmiK135Q
+//user=phemountzhu_db_user
+//resend_key=re_EGm3AnRD_2CeGfiTYhqLBMuoCcS2ZZknF
